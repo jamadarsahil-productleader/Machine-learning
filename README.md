@@ -1,2 +1,31 @@
 # Machine-learning
 Machine Learning Use cases
+BUSINESS PROBLEM
+       ↓
+DEFINE TARGET
+       ↓
+UNDERSTAND DATA
+       ↓
+DATA QUALITY
+       ↓
+FEATURE ENGINEERING
+       ↓
+TRAIN / TEST SPLIT
+       ↓
+PREPROCESSING PIPELINE
+       ↓
+MULTIPLE ALGORITHMS
+       ↓
+MODEL COMPARISON
+       ↓
+HYPERPARAMETER TUNING
+       ↓
+BUSINESS METRIC
+       ↓
+SELECT MODEL
+       ↓
+DEPLOY
+       ↓
+MONITOR
+       ↓
+RETRAIN
